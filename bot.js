@@ -444,25 +444,17 @@ async function startWhatsAppBot() {
       } else if (statusCode === 440) {
         // Connection replaced — another instance is running
         log('⚠️ Error 440: Connection replaced by another client. Make sure only ONE instance of bot.js is running!');
-        log('💡 Waiting 10 seconds before reconnecting...');
-        await new Promise(r => setTimeout(r, 10000));
+        log('💡 Waiting 15 seconds before reconnecting...');
+        await new Promise(r => setTimeout(r, 15000));
         reconnectAttempts++;
-        if (reconnectAttempts <= MAX_RECONNECT) {
-          startWhatsAppBot();
-        } else {
-          log('❌ Max reconnect attempts reached. Please restart manually with: npm start');
-        }
+        startWhatsAppBot();
       } else {
-        // Other errors — reconnect with backoff
+        // Other errors — infinite reconnect with capped backoff (max 60s)
         reconnectAttempts++;
-        if (reconnectAttempts <= MAX_RECONNECT) {
-          const delay = Math.min(2000 * reconnectAttempts, 15000);
-          log(`🔄 Reconnecting in ${delay/1000}s (attempt ${reconnectAttempts}/${MAX_RECONNECT})...`);
-          await new Promise(r => setTimeout(r, delay));
-          startWhatsAppBot();
-        } else {
-          log('❌ Max reconnect attempts reached. Please restart manually with: npm start');
-        }
+        const delay = Math.min(3000 * reconnectAttempts, 60000);
+        log(`🔄 Reconnecting in ${delay/1000}s (attempt ${reconnectAttempts})...`);
+        await new Promise(r => setTimeout(r, delay));
+        startWhatsAppBot();
       }
     } else if (connection === 'open') {
       reconnectAttempts = 0; // Reset on successful connection
@@ -812,4 +804,13 @@ const HOST = process.env.IP || '0.0.0.0';
 
 server.listen(PORT, HOST, () => {
   log(`🌐 Web Dashboard & Health Endpoint listening on ${HOST}:${PORT}`);
+});
+
+// Prevent unhandled errors from crashing the 24/7 process
+process.on('uncaughtException', (err) => {
+  log(`⚠️ Uncaught Exception: ${err?.message || err}`);
+});
+
+process.on('unhandledRejection', (reason) => {
+  log(`⚠️ Unhandled Rejection: ${reason?.message || reason}`);
 });
