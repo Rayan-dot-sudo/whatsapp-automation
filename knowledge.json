@@ -1,7 +1,7 @@
 {
   "company_profile": {
     "name": "Devzk",
-    "website": "https://devzk-portfolio.pages.dev/",
+    "website": "https://devzk.dev/",
     "business_field": "Software Development, AI Solutions & Digital Creative Agency",
     "description": "Devzk is a modern tech and creative agency offering Software Development, Web Development, AI Automations, Chatbots, and Multimedia services.",
     "office_status": "Hum abhi physically office nahi rakhte, hum 100% remotely kaam karte hain (Worldwide / Remote Agency).",
@@ -56,43 +56,45 @@
       "id": 8,
       "name": "AI Photoshoots",
       "description": "Hyper-realistic AI model photoshoots, product staging, and creative portraits without physical cameras."
-    },
-    {
-      "id": 9,
-      "name": "Other Services",
-      "description": "Custom tech and creative requests based on client requirements."
     }
   ],
+  "faqs_and_policies": {
+    "pricing_and_quotes": "Pricing depends on project scope, features, and timeline. Hum free consultation aur custom quote dete hain jab client apni requirement aur approximate budget share karta hai.",
+    "delivery_timeline": "Graphic design / short video edits aam tor par 2-5 din mein complete hote hain. Websites aur AI chatbots 1-3 weeks mein, aur custom software requirements ke mutabiq deliver hota hai.",
+    "work_process": "1) Requirement understanding & free consultation -> 2) Custom quote & timeline -> 3) Milestone-based development with regular updates -> 4) Testing, delivery & post-launch support.",
+    "revisions_and_support": "Har project mein revisions aur launch ke baad dedicated technical support shamil hota hai.",
+    "tech_stack": "React, Next.js, Node.js, Python, FastAPI, Tailwind CSS, Cloud Hosting, aur modern AI models (Gemini, OpenAI, Claude)."
+  },
   "common_answers": {
     "ceo_and_founder": {
-      "english": "The CEO and Founder of Devzk is Muhammad Ryan Zubair, and the Co-Founder is Muhammad Toseef.\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "roman_urdu": "CEO Muhammad Ryan Zubair hain, Founder bhi wahi hain aur Co-Founder Muhammad Toseef hain.\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "urdu": "سی ای او اور بانی محمد ریان زبیر ہیں اور کو-فاؤنڈر محمد توصیف ہیں۔\n\nویب سائٹ: https://devzk-portfolio.pages.dev/"
+      "english": "The CEO and Founder of Devzk is Muhammad Ryan Zubair, and the Co-Founder is Muhammad Toseef.\n\nWebsite: https://devzk.dev/",
+      "roman_urdu": "CEO Muhammad Ryan Zubair hain, Founder bhi wahi hain aur Co-Founder Muhammad Toseef hain.\n\nWebsite: https://devzk.dev/",
+      "urdu": "سی ای او اور بانی محمد ریان زبیر ہیں اور کو-فاؤنڈر محمد توصیف ہیں۔\n\nویب سائٹ: https://devzk.dev/"
     },
     "team_members": {
-      "english": "Devzk Team Members:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "roman_urdu": "Devzk Team Members:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "urdu": "Devzk ٹیم ممبران:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nویب سائٹ: https://devzk-portfolio.pages.dev/"
+      "english": "Devzk Team Members:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nWebsite: https://devzk.dev/",
+      "roman_urdu": "Devzk Team Members:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nWebsite: https://devzk.dev/",
+      "urdu": "Devzk ٹیم ممبران:\n• CEO: Muhammad Ryan Zubair\n• COO: Muhammad Toseef\n• CMO: Muhammad Ahmad Kashif\n• CTO: Haider Ali\n• Manager: Meharzad Waseem\n\nویب سائٹ: https://devzk.dev/"
     },
     "website": {
-      "english": "You can explore our official website and portfolio here:\nhttps://devzk-portfolio.pages.dev/",
-      "roman_urdu": "Aap hamari official website aur portfolio yahan dekh sakte hain:\nhttps://devzk-portfolio.pages.dev/",
-      "urdu": "آپ ہماری آفیشل ویب سائٹ اور پورٹ فولیو یہاں دیکھ سکتے ہیں:\nhttps://devzk-portfolio.pages.dev/"
+      "english": "You can explore our official website and portfolio here:\nhttps://devzk.dev/",
+      "roman_urdu": "Aap hamari official website aur portfolio yahan dekh sakte hain:\nhttps://devzk.dev/",
+      "urdu": "آپ ہماری آفیشل ویب سائٹ اور پورٹ فولیو یہاں دیکھ سکتے ہیں:\nhttps://devzk.dev/"
     },
     "company_name": {
-      "english": "Our company name is Devzk.\nWebsite: https://devzk-portfolio.pages.dev/",
-      "roman_urdu": "Hamari company ka naam Devzk hai.\nWebsite: https://devzk-portfolio.pages.dev/",
-      "urdu": "ہماری کمپنی کا نام Devzk ہے۔\nویب سائٹ: https://devzk-portfolio.pages.dev/"
+      "english": "Our company name is Devzk.\nWebsite: https://devzk.dev/",
+      "roman_urdu": "Hamari company ka naam Devzk hai.\nWebsite: https://devzk.dev/",
+      "urdu": "ہماری کمپنی کا نام Devzk ہے۔\nویب سائٹ: https://devzk.dev/"
     },
     "office_location": {
-      "english": "Currently, we don't have a physical office; we work 100% remotely and serve clients globally.\nWebsite: https://devzk-portfolio.pages.dev/",
-      "roman_urdu": "Hamara abhi koi physical office nahi hai, hum mukammal tor par remotely kaam karte hain.\nWebsite: https://devzk-portfolio.pages.dev/",
-      "urdu": "فی الحال ہمارا کوئی فزیکل آفس نہیں ہے، ہم مکمل طور پر ریموٹلی کام کرتے ہیں۔\nویب سائٹ: https://devzk-portfolio.pages.dev/"
+      "english": "Currently, we don't have a physical office; we work 100% remotely and serve clients globally.\nWebsite: https://devzk.dev/",
+      "roman_urdu": "Hamara abhi koi physical office nahi hai, hum mukammal tor par remotely kaam karte hain.\nWebsite: https://devzk.dev/",
+      "urdu": "فی الحال ہمارا کوئی فزیکل آفس نہیں ہے، ہم مکمل طور پر ریموٹلی کام کرتے ہیں۔\nویب سائٹ: https://devzk.dev/"
     },
     "services_summary": {
-      "english": "At Devzk, we provide Software & Web Development, AI Automations, AI Chatbots, Video Editing, Graphic Designing, AI Video Editing, and AI Photoshoots.\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "roman_urdu": "Devzk mein hum Software Development, Website Development, AI Automations, AI Chatbots, Video Editing, Graphic Designing, AI Video Editing, aur AI Photoshoots provide karte hain.\n\nWebsite: https://devzk-portfolio.pages.dev/",
-      "urdu": "ہم سافٹ ویئر، ویب سائٹ ڈویلپمنٹ، اے آئی آٹومیشنز، چیٹ بوٹس، ویڈیو ایڈیٹنگ، گرافک ڈیزائننگ اور اے آئی فوٹو شوٹس کی خدمات فراہم کرتے ہیں۔\n\nویب سائٹ: https://devzk-portfolio.pages.dev/"
+      "english": "At Devzk, we provide Software & Web Development, AI Automations, AI Chatbots, Video Editing, Graphic Designing, AI Video Editing, and AI Photoshoots.\n\nWebsite: https://devzk.dev/",
+      "roman_urdu": "Devzk mein hum Software Development, Website Development, AI Automations, AI Chatbots, Video Editing, Graphic Designing, AI Video Editing, aur AI Photoshoots provide karte hain.\n\nWebsite: https://devzk.dev/",
+      "urdu": "ہم سافٹ ویئر، ویب سائٹ ڈویلپمنٹ، اے آئی آٹومیشنز، چیٹ بوٹس، ویڈیو ایڈیٹنگ، گرافک ڈیزائننگ اور اے آئی فوٹو شوٹس کی خدمات فراہم کرتے ہیں۔\n\nویب سائٹ: https://devzk.dev/"
     }
   }
 }
