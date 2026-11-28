@@ -1,20 +1,15 @@
 FROM node:20-slim
 
-# Create non-root user (Hugging Face Spaces requirement)
-RUN useradd -m -u 1000 user
-USER user
-ENV HOME=/home/user \
-    PATH=/home/user/.local/bin:$PATH \
-    PORT=7860
+ENV PORT=7860
 
-WORKDIR $HOME/app
+WORKDIR /app
 
 # Copy dependency configs
-COPY --chown=user package*.json ./
+COPY package*.json ./
 RUN npm install
 
 # Copy application files
-COPY --chown=user . .
+COPY . .
 
 EXPOSE 7860
 
