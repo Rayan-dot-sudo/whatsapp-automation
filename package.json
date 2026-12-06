@@ -9,7 +9,7 @@
     "reset": "node -e \"const fs = require('fs'); fs.rmSync('./auth_info', { recursive: true, force: true }); console.log('Session reset complete!');\""
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.19",
+    "@whiskeysockets/baileys": "^7.1.0",
     "dotenv": "^16.4.7",
     "pino": "^9.6.0",
     "qrcode": "^1.5.4",
